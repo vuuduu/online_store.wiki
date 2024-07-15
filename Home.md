@@ -14,7 +14,7 @@
 
 ## Backend
 
-### Flask
+### Flask [DONE]
 - Build Flask workflow (refer to diagram)
 
 ### Express
